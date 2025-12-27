@@ -1,0 +1,194 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    height: 100svh;
+    background:black;
+    user-select: none;
+  }
+  
+  .modalButton {
+    margin: 40px auto 0 auto;
+    width: max-content;
+    height: max-content;
+    background: transparent;
+    padding: 20px;
+    color: white;
+    font-size: 40px;
+    border: 1px solid orange;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: .5s ease;
+  }
+  
+  .modalButton:hover {
+    background: orange;
+    color: black;
+  }
+  .btnContainer {
+    display: flex;
+  }
+  .modal {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background: #000;
+    color: white;
+    z-index: 3;
+    border: 1px solid orange;
+    border-radius: 10px;
+    animation: modal 1s ease forwards;
+  }
+  
+  @keyframes modal {
+    0% {
+        opacity: 0;
+        transform: scale(0);
+        left: 45%;
+        top: 40%;
+        width: 300px;
+        height: 300px;
+    }
+  
+    50% {
+        transform: scale(1);
+        opacity: 1;
+        left: 45%;
+        top: 40%;
+        width: 300px;
+        height: 300px;
+    }
+  
+    70% {
+        transform: scale(1);
+        opacity: 1;
+        left: 45%;
+        top: 40%;
+        width: 300px;
+        height: 300px;
+    }
+  
+    100% {
+        left: 42%;
+        top: 40%;
+        width: 400px;
+        height: 300px;
+    }
+  }
+  .shadow {
+    left: 0;
+    top: 0;
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    z-index: 2;
+    background: rgba(0, 0, 0, .8);
+  }
+  
+  .modalTitle {
+    margin-top: 10px;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: white;
+    text-align: center;
+  }
+  
+  .modal.reverse {
+    animation: chooseModalReverse 1s ease forwards;
+  }
+  
+  @keyframes chooseModalReverse {
+    100% {
+        opacity: 0;
+        transform: scale(0);
+        left: 45%;
+        top: 40%;
+        width: 300px;
+        height: 300px;
+    }
+  
+    70% {
+        transform: scale(1);
+        opacity: 1;
+        left: 45%;
+        top: 40%;
+        width: 300px;
+        height: 300px;
+    }
+  
+    50% {
+        transform: scale(1);
+        opacity: 1;
+        left: 45%;
+        top: 40%;
+        width: 300px;
+        height: 300px;
+    }
+  
+    0% {
+        left: 42%;
+        top: 40%;
+        width: 400px;
+        height: 300px;
+    }
+  }
+  .container {
+    display: flex;
+    justify-content: center;
+    gap: 2vw;
+  }
+  .management {
+    width: 30vw;
+    height: max-content;
+  }
+  .levels {
+    display: flex;
+    flex-direction: column;
+    gap: .8vh;
+  }
+  .level {
+    border: 1px solid orange;
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size:30px;
+    cursor: pointer;
+    height: 10vh;
+  }
+  .level.active {
+    background: orange;
+    color: black;
+  }
+  .level:hover {
+    background: orange;
+    color: black;
+  }
+
+  .restart {
+    margin-top: 0.8vh;
+    border: 1px solid orange;
+    border-radius: var(--border-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size:30px;
+    cursor: pointer;
+    height: 10vh;
+  }
+  .restart:hover {
+    background: orange;
+    color: black;
+  }
